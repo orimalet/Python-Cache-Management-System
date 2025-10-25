@@ -6,7 +6,7 @@ In computers, memory is located in different parts of the computer; memory on di
 
 It is therefore wise to use the cache memory in a smart way, so that pages of memory that are more likely to be accessed are already in the cache. This means that there are fewer accesses to disk memory, and the memory transaction is ultimately quicker.
 
-In this assignment, you will use Python to simulate a cache with two management techniques, which are explained below. This assignment will test your ability to use and manipulate collections in Python.
+In this assignment, I will use Python to simulate a cache with two management techniques, which are explained below. This assignment will test the ability to use and manipulate collections in Python.
 
 The cache operates in the following manner:
 
